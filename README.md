@@ -19,8 +19,8 @@ OpenWrt、软路由、Unreal Engine、用户脚本也玩过一阵。
 - **[Bilibili-Shield](https://github.com/Sakurairinaqwq/Bilibili-Shield)**  
   B 站全能护盾（油猴脚本）。广告净化 + 功能解锁 + Railgun 风格 UI。目前星数最多的项目。
 
-- **[Twitter-Railgun](https://github.com/Sakurairinaqwq/Twitter-Railgun)** / **[BlueSky-to-Twitter](https://github.com/Sakurairinaqwq/BlueSky-to-Twitter)**  
-  见缝插针拉黑骚扰者 / 把 BlueSky 图标改回 Twitter。
+- **[CodexPlus](https://github.com/Sakurairinaqwq/CodexPlus)**
+  基于C++和QT6的跨平台高性能Codex替换客户端！OpenAI Fuck You!
 
 - Unreal Engine 相关  
   - [AsyncTickPhysics](https://github.com/Sakurairinaqwq/AsyncTickPhysics)  
